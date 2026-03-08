@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tweet Sentiment Analysis (Streamlit App)
 
 This project predicts the sentiment of tweets using Machine Learning and provides a simple Streamlit UI.
@@ -41,3 +42,7 @@ The trained model achieved approximately **80–85% accuracy** on the test datas
 ## How to Run the Project
 
 1. Install dependencies
+=======
+# tweet-sentiment-analysis
+A machine learning web application that predicts tweet sentiment (Positive, Negative, Neutral) using NLP and Logistic Regression with a Streamlit interface.
+>>>>>>> cc52022eeede77c0a7b23f3490795c66a619dfa2
