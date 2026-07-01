@@ -93,3 +93,20 @@ def predict_sentiment(text):
     # ML prediction
     vector = vectorizer.transform([cleaned])
     return model.predict(vector)[0]
+
+def predict_sentiments(texts):
+    cleaned_texts = texts.fillna("").astype(str).map(clean_text)
+    predictions = model.predict(vectorizer.transform(cleaned_texts))
+    labels = []
+
+    for cleaned_text, prediction in zip(cleaned_texts, predictions):
+        words = set(cleaned_text.split())
+
+        if words & positive_words:
+            labels.append("positive")
+        elif words & negative_words:
+            labels.append("negative")
+        else:
+            labels.append(prediction)
+
+    return labels
