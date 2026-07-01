@@ -1,48 +1,44 @@
-<<<<<<< HEAD
-# Tweet Sentiment Analysis (Streamlit App)
-
-This project predicts the sentiment of tweets using Machine Learning and provides a simple Streamlit UI.
-
-## Features
-- Text preprocessing using NLTK
-- TF-IDF vectorization
-- Naive Bayes classifier
-- Streamlit frontend
-
-## Run the App
-```bash
-pip install -r requirements.txt
-streamlit run app.py
 # Tweet Sentiment Analysis
 
-This project is a Machine Learning based web application that analyzes the sentiment of tweets and classifies them as Positive, Negative, or Neutral.
-
-## Technologies Used
-- Python
-- Natural Language Processing (NLP)
-- Scikit-learn
-- Streamlit
-- Pandas
+A Streamlit app that predicts tweet sentiment as positive, negative, or neutral
+with NLP preprocessing, TF-IDF features, and Logistic Regression.
 
 ## Features
-- Cleans tweet text using NLP preprocessing
-- Converts text to numerical features using TF-IDF
-- Uses Logistic Regression for classification
-- Interactive web interface built with Streamlit
 
-## Dataset
-The dataset contains tweets labeled with three sentiments:
-- Positive
-- Negative
-- Neutral
+- Analyze a single tweet or short text input.
+- Upload a saved tweet CSV and score each row.
+- Detect common tweet text columns such as `text`, `tweet`, `tweet_text`,
+  `full_text`, `content`, and `body`.
+- Download CSV results with a `predicted_sentiment` column.
+- Show the trained model accuracy inside the app.
 
-## Model Accuracy
-The trained model achieved approximately **80–85% accuracy** on the test dataset.
+## CSV batch prediction
 
-## How to Run the Project
+Use **Batch analyze a tweet CSV** to score exported tweet data from TweetClaw or
+another source. Uploads are limited to 2 MB and 5000 rows so the Streamlit app
+stays responsive.
 
-1. Install dependencies
-=======
-# tweet-sentiment-analysis
-A machine learning web application that predicts tweet sentiment (Positive, Negative, Neutral) using NLP and Logistic Regression with a Streamlit interface.
->>>>>>> cc52022eeede77c0a7b23f3490795c66a619dfa2
+## Technologies Used
+
+- Python
+- Streamlit
+- Pandas
+- NLTK
+- Scikit-learn
+
+## How To Run
+
+1. Install dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+2. Ensure `twitter.csv` exists in the project root with `tweet` and `label`
+   columns.
+
+3. Start the app:
+
+   ```bash
+   streamlit run app.py
+   ```
